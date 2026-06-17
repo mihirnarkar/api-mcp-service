@@ -1,0 +1,23 @@
+# API-MCP-SERVICE
+
+Target: d:\java mcp\API-MCP-SERVICE
+
+198 lines
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath

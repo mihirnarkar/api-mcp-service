@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "banking-mcp-server": {
+      "url": "http://localhost:8083/sse",
+      "type": "sse",
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Client-Key": "kyc-service-client-key",
+        "X-Client-Secret": "kyc-service-client-secret"
+      }
+    }
+  }
+}

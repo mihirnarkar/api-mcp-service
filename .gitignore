@@ -1,0 +1,14 @@
+# Java / Maven
+/target/
+*.class
+/.idea/
+*.log
+/.settings/
+/.project
+/.classpath
+
+# Maven wrapper
+/.mvn/
+
+# Intellij
+out/
