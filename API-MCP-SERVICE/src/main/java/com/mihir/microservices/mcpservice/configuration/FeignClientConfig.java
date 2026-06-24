@@ -4,6 +4,7 @@ import feign.Logger;
 import feign.Request;
 import feign.codec.ErrorDecoder;
 import com.mihir.microservices.mcpservice.exception.AuthServiceException;
+import com.mihir.microservices.mcpservice.exception.FundServiceException;
 import com.mihir.microservices.mcpservice.exception.KycServiceException;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Bean;
@@ -68,6 +69,12 @@ public class FeignClientConfig {
             } else if (requestUrl.contains("/api/v1/kyc/")) {
                 return new KycServiceException(
                         String.format("KYC Service error [HTTP %d]: %s", status, errorBody));
+            } else if (requestUrl.contains("/fs/v1/funds/")) {
+                return new FundServiceException(
+                        String.format("Fund Service error [HTTP %d]: %s", status, errorBody));
+            } else if (requestUrl.contains("/api/bff/v1/search/")) {
+                return new FundServiceException(
+                        String.format("Branch Search Service error [HTTP %d]: %s", status, errorBody));
             }
 
             return new RuntimeException(

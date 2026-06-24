@@ -36,6 +36,16 @@ public class McpServiceProperties {
     private String clientSecret;
 
     /**
+     * Base URL of the Fund Service (e.g., https://apimf.icicipruamc.com).
+     */
+    private String fundServiceUrl;
+
+    /**
+     * Base URL of the Branch Search Service (e.g., https://appdr.icicipruamc.com).
+     */
+    private String branchSearchUrl;
+
+    /**
      * Connection timeout in milliseconds for HTTP calls.
      */
     private int connectionTimeout = 5000;
