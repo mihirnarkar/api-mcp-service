@@ -29,6 +29,12 @@ public class GlobalExceptionHandler {
         return buildErrorResponse(HttpStatus.SERVICE_UNAVAILABLE, ex.getMessage());
     }
 
+    @ExceptionHandler(FundServiceException.class)
+    public ResponseEntity<Map<String, Object>> handleFundServiceException(FundServiceException ex) {
+        log.error("Fund/Branch Service error: {}", ex.getMessage(), ex);
+        return buildErrorResponse(HttpStatus.SERVICE_UNAVAILABLE, ex.getMessage());
+    }
+
     @ExceptionHandler(IllegalArgumentException.class)
     public ResponseEntity<Map<String, Object>> handleIllegalArgumentException(IllegalArgumentException ex) {
         log.error("Validation error: {}", ex.getMessage(), ex);

@@ -39,8 +39,8 @@ public class McpController {
         infoResponse.put("version", "1.0.0");
         infoResponse.put("protocol", "MCP (Model Context Protocol)");
         infoResponse.put("transport", "HTTP/SSE (WebMVC)");
-        infoResponse.put("tools", new String[]{"generateAuthToken", "checkKyc"});
-        infoResponse.put("description", "MCP Server exposing Auth token generation and KYC check tools for AI assistants");
+        infoResponse.put("tools", new String[]{"generateAuthToken", "checkKyc", "getFundQuantMetrics", "getFundPortfolio", "searchBranch"});
+        infoResponse.put("description", "MCP Server exposing Auth, KYC, Fund Metrics, Fund Portfolio, and Branch Search tools for AI assistants");
         return ResponseEntity.status(HttpStatus.OK).body(infoResponse);
     }
 
